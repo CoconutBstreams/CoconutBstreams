@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multistream Hub</title>
+
+<style>
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0f0f0f;
+  font-family: Arial, sans-serif;
+}
+
+.wrapper {
+  display: flex;
+  height: 100vh;
+  padding: 10px;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+/* LEFT SIDE (Kick video + chat) */
+.left {
+  flex: 2.2;
+  display: flex;
+  gap: 10px;
+}
+
+.kick-video {
+  flex: 3;
+}
+
+.kick-chat {
+  flex: 1.2;
+}
+
+/* RIGHT SIDE (Twitch + YouTube chat stacked) */
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-box {
+  flex: 1;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- LEFT -->
+  <div class="left">
+    <div class="kick-video">
+      <iframe src="https://player.kick.com/CoconutB"></iframe>
+    </div>
+
+    <div class="kick-chat">
+      <iframe src="https://kick.com/popout/CoconutB/chat"></iframe>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+
+    <div class="chat-box">
+      <iframe src="https://www.twitch.tv/embed/CoconutB/chat?parent=CoconutBstreams.github.io"></iframe>
+    </div>
+
+    <div class="chat-box">
+      <iframe src="https://www.youtube.com/live_chat?v=fZR3A_kK6Iw&embed_domain=CoconutBstreams.github.io"></iframe>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
